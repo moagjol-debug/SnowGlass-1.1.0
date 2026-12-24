@@ -1,0 +1,12 @@
+# Optional: system media control (Spotify / Yandex Music / Telegram ...) and voice ducking.
+winrt-runtime>=2.0
+winrt-Windows.Foundation>=2.0
+winrt-Windows.Foundation.Collections>=2.0
+winrt-Windows.Storage.Streams>=2.0
+winrt-Windows.Media.Control>=2.0
+winrt-Windows.UI.Notifications>=2.0
+winrt-Windows.UI.Notifications.Management>=2.0
+winrt-Windows.ApplicationModel>=2.0
+pycaw>=20240210
+comtypes
+psutil
